@@ -42,7 +42,7 @@ curl -s -X POST "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExte
 
 ## Don't want to maintain this?
 
-The hard part isn't the requests. It's keeping a list of every company on every ATS and a parser for each one. [JobsPipe](https://jobspipe.dev/ats-job-aggregator) does that for you: one API key, one schema, 30+ sources, no board names needed. You can try it without a key:
+The hard part isn't the requests. It's keeping a list of every company on every ATS and a parser for each one. [JobsPipe](https://jobspipe.dev/ats-job-aggregator) does that for you: one API key, one schema, 60+ sources, no board names needed. You can try it without a key:
 
 ```bash
 curl -d '{"limit":3}' https://api.jobspipe.dev/v1/sandbox/jobs/search
